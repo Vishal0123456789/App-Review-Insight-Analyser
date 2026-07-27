@@ -1,0 +1,8 @@
+streamlit==1.50.0
+pandas==2.3.3
+altair==5.5.0
+python-dotenv
+google-play-scraper
+langdetect
+openai
+requests
